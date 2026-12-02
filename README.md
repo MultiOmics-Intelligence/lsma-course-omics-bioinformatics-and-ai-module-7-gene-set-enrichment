@@ -65,7 +65,7 @@ Apply Bonferroni and Benjamini–Hochberg to the six p-values. List the pathways
 
 ### 4. Build a network of the significant genes
 
-Lesson to revisit: Module 7, lesson 5.
+Lesson to revisit: Module 7, lesson 6.
 
 Use the teaching table of links in `data/glucose_links.tsv`. Keep only the genes in your list, count nodes, links and pieces; then put the missing genes back and count again. Save `results/network_summary.tsv`.
 
